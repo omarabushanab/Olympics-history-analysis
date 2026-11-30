@@ -2,10 +2,14 @@ import pandas as pd
 import streamlit as st
 
 
-def apply_filters(df: pd.DataFrame) -> pd.DataFrame:
+def apply_filters(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     """
-    Display dashboard filters in the sidebar and return
-    the filtered DataFrame.
+    Display dashboard filters in the sidebar.
+
+    Returns:
+        filtered_df: DataFrame with all filters applied.
+        gender_analysis_df: DataFrame with Year, Season, and Sport
+                            filters applied, excluding Gender.
     """
 
     filtered_df = df.copy()
@@ -53,21 +57,20 @@ def apply_filters(df: pd.DataFrame) -> pd.DataFrame:
         filtered_df["Sport"].isin(selected_sports)
     ]
 
+    # Keep a copy before applying the gender filter
+    gender_analysis_df = filtered_df.copy()
+
     # 4. Gender
     genders = sorted(df["Sex"].dropna().unique())
-
     selected_genders = st.sidebar.multiselect(
         "Gender",
         options=genders,
         default=genders,
-        format_func=lambda x: {
-            "M": "Male",
-            "F": "Female"
-        }.get(x, x)
+        format_func=lambda x: {"M": "Male", "F": "Female"}.get(x, x)
     )
 
     filtered_df = filtered_df[
         filtered_df["Sex"].isin(selected_genders)
     ]
 
-    return filtered_df
+    return filtered_df, gender_analysis_df
