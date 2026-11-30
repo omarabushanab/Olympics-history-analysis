@@ -1,0 +1,55 @@
+Year,Season,City,Host_Country,Host_NOC,Edition,Previous_Year,Medals_Previous,Medals_Hosting,Medal_Change,More_Medals_When_Hosting
+1924,Summer,Paris,France,FRA,1924 Summer - France,1920.0,141.0,110.0,-31.0,False
+2016,Summer,Rio de Janeiro,Brazil,BRA,2016 Summer - Brazil,2012.0,59.0,50.0,-9.0,False
+1936,Winter,Garmisch-Partenkirchen,Germany,GER,1936 Winter - Germany,1932.0,14.0,7.0,-7.0,False
+1956,Summer,Stockholm,Australia,AUS,1956 Summer - Australia,1956.0,67.0,67.0,0.0,False
+1956,Summer,Melbourne,Australia,AUS,1956 Summer - Australia,1956.0,67.0,67.0,0.0,False
+1960,Winter,Squaw Valley,USA,USA,1960 Winter - USA,1956.0,26.0,27.0,1.0,True
+1976,Winter,Innsbruck,Austria,AUT,1976 Winter - Austria,1972.0,5.0,7.0,2.0,True
+1968,Winter,Grenoble,France,FRA,1968 Winter - France,1964.0,7.0,9.0,2.0,True
+1988,Winter,Calgary,Canada,CAN,1988 Winter - Canada,1984.0,4.0,6.0,2.0,True
+1998,Winter,Nagano,Japan,JPN,1998 Winter - Japan,1994.0,10.0,13.0,3.0,True
+1928,Winter,Sankt Moritz,Switzerland,SUI,1928 Winter - Switzerland,1924.0,9.0,12.0,3.0,True
+2006,Winter,Torino,Italy,ITA,2006 Winter - Italy,2002.0,21.0,25.0,4.0,True
+1952,Winter,Oslo,Norway,NOR,1952 Winter - Norway,1948.0,13.0,19.0,6.0,True
+1956,Winter,Cortina d'Ampezzo,Italy,ITA,1956 Winter - Italy,1952.0,2.0,8.0,6.0,True
+1994,Winter,Lillehammer,Norway,NOR,1994 Winter - Norway,1992.0,24.0,30.0,6.0,True
+1952,Summer,Helsinki,Finland,FIN,1952 Summer - Finland,1948.0,33.0,40.0,7.0,True
+1968,Summer,Mexico City,Mexico,MEX,1968 Summer - Mexico,1964.0,1.0,9.0,8.0,True
+1992,Winter,Albertville,France,FRA,1992 Winter - France,1988.0,2.0,12.0,10.0,True
+1964,Winter,Innsbruck,Austria,AUT,1964 Winter - Austria,1960.0,6.0,17.0,11.0,True
+1976,Summer,Montreal,Canada,CAN,1976 Summer - Canada,1972.0,11.0,23.0,12.0,True
+2004,Summer,Athina,Greece,GRE,2004 Summer - Greece,2000.0,18.0,31.0,13.0,True
+1948,Winter,Sankt Moritz,Switzerland,SUI,1948 Winter - Switzerland,1936.0,10.0,28.0,18.0,True
+1980,Winter,Lake Placid,USA,USA,1980 Winter - USA,1976.0,11.0,30.0,19.0,True
+1932,Winter,Lake Placid,USA,USA,1932 Winter - USA,1928.0,14.0,34.0,20.0,True
+2010,Winter,Vancouver,Canada,CAN,2010 Winter - Canada,2006.0,69.0,90.0,21.0,True
+1948,Summer,London,UK,GBR,1948 Summer - UK,1936.0,36.0,61.0,25.0,True
+1928,Summer,Amsterdam,Netherlands,NED,1928 Summer - Netherlands,1924.0,27.0,57.0,30.0,True
+1964,Summer,Tokyo,Japan,JPN,1964 Summer - Japan,1960.0,31.0,62.0,31.0,True
+1996,Summer,Atlanta,USA,USA,1996 Summer - USA,1992.0,224.0,259.0,35.0,True
+1988,Summer,Seoul,South Korea,KOR,1988 Summer - South Korea,1984.0,41.0,77.0,36.0,True
+1960,Summer,Roma,Italy,ITA,1960 Summer - Italy,1956.0,47.0,88.0,41.0,True
+2014,Winter,Sochi,Russia,RUS,2014 Winter - Russia,2010.0,25.0,68.0,43.0,True
+2012,Summer,London,UK,GBR,2012 Summer - UK,2008.0,81.0,126.0,45.0,True
+1956,Summer,Stockholm,Australia,AUS,1956 Summer - Australia,1952.0,20.0,67.0,47.0,True
+1956,Summer,Melbourne,Australia,AUS,1956 Summer - Australia,1952.0,20.0,67.0,47.0,True
+2002,Winter,Salt Lake City,USA,USA,2002 Winter - USA,1998.0,34.0,84.0,50.0,True
+2000,Summer,Sydney,Australia,AUS,2000 Summer - Australia,1996.0,132.0,183.0,51.0,True
+1992,Summer,Barcelona,Spain,ESP,1992 Summer - Spain,1988.0,5.0,69.0,64.0,True
+2008,Summer,Beijing,China,CHN,2008 Summer - China,2004.0,94.0,184.0,90.0,True
+1906,Summer,Athina,Greece,GRE,1906 Summer - Greece,1904.0,2.0,102.0,100.0,True
+1932,Summer,Los Angeles,USA,USA,1932 Summer - USA,1928.0,88.0,189.0,101.0,True
+1912,Summer,Stockholm,Sweden,SWE,1912 Summer - Sweden,1908.0,84.0,190.0,106.0,True
+1980,Summer,Moskva,Soviet Union,URS,1980 Summer - Soviet Union,1976.0,286.0,442.0,156.0,True
+1920,Summer,Antwerpen,Belgium,BEL,1920 Summer - Belgium,1912.0,19.0,188.0,169.0,True
+1936,Summer,Berlin,Germany,GER,1936 Summer - Germany,1932.0,43.0,224.0,181.0,True
+1900,Summer,Paris,France,FRA,1900 Summer - France,1896.0,11.0,235.0,224.0,True
+1908,Summer,London,UK,GBR,1908 Summer - UK,1906.0,39.0,368.0,329.0,True
+1904,Summer,St. Louis,USA,USA,1904 Summer - USA,1900.0,63.0,394.0,331.0,True
+1896,Summer,Athina,Greece,GRE,1896 Summer - Greece,,,48.0,,False
+1924,Winter,Chamonix,France,FRA,1924 Winter - France,,,10.0,,False
+1972,Summer,Munich,Germany,GER,1972 Summer - Germany,1968.0,,,,False
+1972,Winter,Sapporo,Japan,JPN,1972 Winter - Japan,1968.0,,3.0,,False
+1984,Summer,Los Angeles,USA,USA,1984 Summer - USA,1980.0,,352.0,,False
+1984,Winter,Sarajevo,Yugoslavia,YUG,1984 Winter - Yugoslavia,1980.0,,1.0,,False
