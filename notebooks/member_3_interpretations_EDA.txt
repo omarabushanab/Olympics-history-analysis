@@ -1,0 +1,45 @@
+135571 unique athletes in the dataset and 271116 participations in total
+
+statistical description on all athletes is meaningless as demographics
+like age, weight and height are different from one sport to another.
+
+sports with least athletes competed in it are:
+
+Aeronautics	1
+Basque Pelota	2
+Roque	4
+Racquets	7
+Croquet	10
+Jeu De Paume	11
+Motorboating	14
+Cricket	24
+Military Ski Patrol	24
+Alpinism	25
+
+Aeronautics: write small definition on Aeronautics, its history in olympics
+and the sole winner of its game hermann schreiber
+
+Winter games introduced in 1924, before that only Summer games were held
+
+sports kept getting added and removed throughout the years. graph shows the trend
+
+Egypt
+
+egypt participated always under team name Egypt in the dataset
+
+only participant to participate in the same event in the same games multiple times
+is Enayat Allah Ibrahim, art competitions 1924 summer no medal.
+
+Egypt won total of 27 medals, all in individual sport types, 
+Gold: 7
+Silver: 8
+Bronze: 12, 2 by women
+
+
+egypt participated in total of 22 olympics games out of a total of 51 games. 
+This excludes the 2 years where egypt participated with syria under the name of United Arab Republic
+1960, 1964 (check year dates)
+21 of the olympic games were Summer and only once did egypt participate in winter 1984
+in the alpine skiing sport by Jamil Omar Hatem Abdulalem
+
+
