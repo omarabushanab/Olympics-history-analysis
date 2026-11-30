@@ -10,6 +10,9 @@ st.set_page_config(
     page_icon= "🏅",
     layout= "wide"
 )
+from utils.theme import apply_theme
+
+apply_theme()
 
 st.title("Olympic Participation & Gender")
 
