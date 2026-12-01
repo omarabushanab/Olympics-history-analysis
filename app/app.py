@@ -13,6 +13,10 @@ st.set_page_config(
 )
 
 apply_theme()
+# Page paths (adjust if your pages live in a different directory)
+PAGE_PARTICIPATION = "pages/1_Participation_Gender.py"
+PAGE_MEDALS = "pages/2_Medal_Analysis.py"
+PAGE_ATHLETES_EGYPT = "pages/3_Athletes_Egypt.py"
 
 # --------------------------------------------------
 # Header
@@ -40,7 +44,10 @@ col1, col2, col3 = st.columns(3)
 
 with col1:
     st.markdown("### 👥")
-    st.markdown("**Participation & Gender**")
+    st.page_link(
+        PAGE_PARTICIPATION,
+        label="**Participation & Gender**",
+    )
     st.write("""
     Explore athlete participation, gender representation,
     and changes in Olympic participation across different editions.
@@ -48,7 +55,10 @@ with col1:
 
 with col2:
     st.markdown("### 🏅")
-    st.markdown("**Medal Analysis**")
+    st.page_link(
+        PAGE_MEDALS,
+        label="**Medal Analysis**",
+    )
     st.write("""
     Analyze country medal performance, hosting advantage,
     gender medal records, and medal counting methodology.
@@ -56,10 +66,13 @@ with col2:
 
 with col3:
     st.markdown("### 📈")
-    st.markdown("**Additional Analysis**")
+    st.page_link(
+        PAGE_ATHLETES_EGYPT,
+        label="**Athletes & Egypt / Additional Analysis**",
+    )
     st.write("""
-    Explore additional Olympic trends, patterns,
-    and insights through exploratory data analysis.
+    Explore athlete demographics, non-combat sports,
+    medallist comparisons, and Egypt & Arab nations performance.
     """)
 
 st.info(
