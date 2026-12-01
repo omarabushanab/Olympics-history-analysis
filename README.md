@@ -164,6 +164,11 @@ The application will open locally at:
 
 `http://localhost:8501`
 
+## Deployed
+### Streamlit
+
+follow link: https://olympics-history.streamlit.app
+
 ## 👥 Project Team
 
 This project was developed collaboratively by:
