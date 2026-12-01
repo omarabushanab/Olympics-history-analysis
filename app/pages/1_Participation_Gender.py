@@ -14,7 +14,7 @@ from utils.theme import apply_theme
 
 apply_theme()
 
-st.title("Olympic Participation & Gender")
+st.title("🏅 Olympic Participation & Gender")
 
 st.markdown("""
 Explore the evolution of Olympic participation, the growth of

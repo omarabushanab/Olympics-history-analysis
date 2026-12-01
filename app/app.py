@@ -104,7 +104,7 @@ st.subheader("👨‍💻 Project Team & Contributions")
 col1, col2, col3 = st.columns(3)
 
 with col1:
-    st.markdown("### Mohamed Hamzawy")
+    st.markdown("### Mohamed Hamzawi")
     st.caption("Member 1")
     st.write("""
     **Participation & Gender Analysis**
